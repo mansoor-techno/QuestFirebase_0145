@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Simple loading indicator image shown while data is being fetched -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="200dp"
+    android:height="200dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:fillColor="#FF6650A4"
+        android:pathData="M24,4A20,20 0,1 1,4 24h4A16,16 0,1 0,24 8z" />
+    <path
+        android:fillColor="#336650A4"
+        android:pathData="M4,24A20,20 0,0 1,24 4v4A16,16 0,0 0,8 24z" />
+</vector>
